@@ -106,14 +106,9 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     libGLES_mali \
-    camera.exynos850 \
     gatekeeper.exynos850 \
     vulkan.mali \
     libSEF.quram \
-    libexynoscamera3 \
-    libexynoscamera_plugin \
-    libexynoscamera_tdnr_plugin \
-    libexynoscamera_compat \
     libmfb \
     libprofileparamstorage \
     libremosaic_wrapper \
