@@ -30,9 +30,9 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libion_exynos",
                 "libbase",
-                "android.hardware.graphics.mapper@4.0",
                 "libz",
                 "libcutils",
+                "android.hardware.graphics.mapper@4.0",
                 "libhidlbase",
                 "libhardware",
                 "libc++",
@@ -52,9 +52,9 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libion_exynos",
                 "libbase",
-                "android.hardware.graphics.mapper@4.0",
                 "libz",
                 "libcutils",
+                "android.hardware.graphics.mapper@4.0",
                 "libhidlbase",
                 "libhardware",
                 "libc++",
@@ -69,7 +69,6 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 
 cc_prebuilt_library_shared {
     name: "gatekeeper.exynos850",
@@ -185,9 +184,6 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
-
-
 
 cc_prebuilt_library_shared {
     name: "libmfb",
@@ -594,7 +590,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/sensors.grip.so",
             ],
             shared_libs: [
-                "libutils-v32",
                 "liblog",
                 "libcutils",
                 "libutils",
@@ -614,7 +609,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/sensors.grip.so",
             ],
             shared_libs: [
-                "libutils-v32",
                 "liblog",
                 "libcutils",
                 "libutils",
@@ -704,7 +698,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/sensors.sensorhub.so",
             ],
             shared_libs: [
-                "libutils-v32",
                 "android.hardware.sensors@1.0",
                 "android.hardware.sensors@2.0",
                 "android.hardware.sensors@2.0-ScopedWakelock",
@@ -727,7 +720,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/sensors.sensorhub.so",
             ],
             shared_libs: [
-                "libutils-v32",
                 "android.hardware.sensors@1.0",
                 "android.hardware.sensors@2.0",
                 "android.hardware.sensors@2.0-ScopedWakelock",
@@ -1225,7 +1217,6 @@ cc_prebuilt_library_shared {
                 "libkeymaster4_1support",
                 "libhidlbase",
                 "libcrypto-tm",
-                "libcrypto",
                 "libteecl",
                 "libc++",
                 "libc",
@@ -1431,7 +1422,6 @@ cc_prebuilt_library_shared {
                 "libshim_crypto",
                 "libkeymaster_messages",
                 "libcrypto-tm",
-                "libcrypto",
                 "liblog",
                 "libcutils",
                 "libutils",
@@ -2138,4 +2128,3 @@ install_symlink {
     installed_location: "lib64/hw/vulkan.universal3830.so",
     symlink_target: "/vendor/lib64/egl/libGLES_mali.so",
 }
-
