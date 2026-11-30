@@ -8,7 +8,7 @@ soong_namespace {
         "hardware/samsung",
         "hardware/samsung_slsi-linaro/exynos",
         "hardware/samsung_slsi-linaro/graphics",
-        "hardware/samsung_slsi-linaro/exynos/gralloc/gralloc3",
+        "hardware/samsung_slsi-linaro/exynos/gralloc/gralloc4",
     ],
 }
 
@@ -29,6 +29,8 @@ cc_prebuilt_library_shared {
                 "libgralloctypes",
                 "liblog",
                 "libion_exynos",
+                "libbase",
+                "android.hardware.graphics.mapper@4.0",
                 "libz",
                 "libcutils",
                 "libhidlbase",
@@ -49,6 +51,8 @@ cc_prebuilt_library_shared {
                 "libgralloctypes",
                 "liblog",
                 "libion_exynos",
+                "libbase",
+                "android.hardware.graphics.mapper@4.0",
                 "libz",
                 "libcutils",
                 "libhidlbase",
