@@ -128,6 +128,11 @@ PRODUCT_PACKAGES += \
     liboemcrypto \
     libwvhidl \
     libswdap \
+    libmyspace \
+    libaudiosaplus_sec \
+    lib_SoundAlive_3DPosition_ver202 \
+    lib_SoundAlive_AlbumArt_ver105 \
+    lib_SoundAlive_play_plus_ver500 \
     android.hardware.gnss@2.1-impl \
     vendor.samsung.hardware.gnss@2.1-impl \
     libSemDataProps \
