@@ -896,6 +896,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/soundfx/libmyspace.so",
             ],
             shared_libs: [
+                "lib_SoundAlive_3DPosition_ver202",
                 "libaudioutils",
                 "libcutils",
                 "liblog",
@@ -911,6 +912,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/soundfx/libmyspace.so",
             ],
             shared_libs: [
+                "lib_SoundAlive_3DPosition_ver202",
                 "libaudioutils",
                 "libcutils",
                 "liblog",
@@ -940,6 +942,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/soundfx/libaudiosaplus_sec.so",
             ],
             shared_libs: [
+                "lib_SoundAlive_AlbumArt_ver105",
+                "lib_SoundAlive_play_plus_ver500",
                 "libaudioutils",
                 "libcutils",
                 "liblog",
@@ -955,6 +959,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/soundfx/libaudiosaplus_sec.so",
             ],
             shared_libs: [
+                "lib_SoundAlive_AlbumArt_ver105",
+                "lib_SoundAlive_play_plus_ver500",
                 "libaudioutils",
                 "libcutils",
                 "liblog",
