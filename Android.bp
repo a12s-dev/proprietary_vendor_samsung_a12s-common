@@ -2152,7 +2152,6 @@ cc_prebuilt_library_shared {
                 "libc",
             ],
         },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2177,7 +2176,6 @@ cc_prebuilt_library_shared {
                 "libm",
             ],
         },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2225,7 +2223,6 @@ cc_prebuilt_library_shared {
                 "libutils",
             ],
         },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2267,7 +2264,6 @@ cc_prebuilt_library_shared {
                 "libm",
             ],
         },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2307,99 +2303,6 @@ cc_prebuilt_library_shared {
                 "libm",
             ],
         },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libBeauty_v4.camera.samsung",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libBeauty_v4.camera.samsung.so",
-            ],
-            shared_libs: [
-                "libFace_Landmark_API.camera.samsung",
-                "libHprFace_GAE_api.camera.samsung",
-                "libbeautyshot.arcsoft",
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblog",
-                "libm",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libBeauty_v4.camera.samsung.so",
-            ],
-            shared_libs: [
-                "libFace_Landmark_API.camera.samsung",
-                "libHprFace_GAE_api.camera.samsung",
-                "libbeautyshot.arcsoft",
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblog",
-                "libm",
-            ],
-        },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libDualCamBokehCapture.camera.samsung",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libDualCamBokehCapture.camera.samsung.so",
-            ],
-            shared_libs: [
-                "libBeauty_v4.camera.samsung",
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libDualCamBokehCapture.camera.samsung.so",
-            ],
-            shared_libs: [
-                "libBeauty_v4.camera.samsung",
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "libdualcam_refocus_image",
-                "libhigh_dynamic_range_bokeh",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2439,7 +2342,6 @@ cc_prebuilt_library_shared {
                 "libmpbase",
             ],
         },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2477,7 +2379,6 @@ cc_prebuilt_library_shared {
                 "liblog",
             ],
         },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2515,7 +2416,6 @@ cc_prebuilt_library_shared {
                 "libm",
             ],
         },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2555,245 +2455,6 @@ cc_prebuilt_library_shared {
                 "libz",
             ],
         },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libbeautyshot.arcsoft",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libbeautyshot.arcsoft.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libbeautyshot.arcsoft.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libface_landmark_lite.arcsoft",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libface_landmark_lite.arcsoft.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libface_landmark_lite.arcsoft.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libFaceService",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libFaceService.so",
-            ],
-            shared_libs: [
-                "android.hardware.biometrics.common-V2-ndk",
-                "android.hardware.biometrics.face-V2-ndk",
-                "android.hardware.graphics.bufferqueue@1.0",
-                "android.hardware.graphics.common-V3-ndk",
-                "android.hidl.token@1.0-utils",
-                "libbase",
-                "libbinder",
-                "libbinder_ndk",
-                "libc",
-                "libc++",
-                "libcamera2ndk_vendor",
-                "libcrypto",
-                "libcutils",
-                "libdl",
-                "libgui_vendor",
-                "libhidlbase",
-                "liblog",
-                "libm",
-                "libmediandk",
-                "libnativewindow",
-                "libsecfr_engine",
-                "libsecfr_model",
-                "libstagefright_foundation",
-                "libui",
-                "libutils",
-                "vendor.samsung.hardware.biometrics.face-V2-ndk",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libFaceService.so",
-            ],
-            shared_libs: [
-                "android.hardware.biometrics.common-V2-ndk",
-                "android.hardware.biometrics.face-V2-ndk",
-                "android.hardware.graphics.bufferqueue@1.0",
-                "android.hardware.graphics.common-V3-ndk",
-                "android.hidl.token@1.0-utils",
-                "libbase",
-                "libbinder",
-                "libbinder_ndk",
-                "libc",
-                "libc++",
-                "libcamera2ndk_vendor",
-                "libcrypto",
-                "libcutils",
-                "libdl",
-                "libgui_vendor",
-                "libhidlbase",
-                "liblog",
-                "libm",
-                "libmediandk",
-                "libnativewindow",
-                "libsecfr_engine",
-                "libsecfr_model",
-                "libstagefright_foundation",
-                "libui",
-                "libutils",
-                "vendor.samsung.hardware.biometrics.face-V2-ndk",
-            ],
-        },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libvideobeauty.arcsoft",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libvideobeauty.arcsoft.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libvideobeauty.arcsoft.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libvideobeauty_interface",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libvideobeauty_interface.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblog",
-                "libm",
-                "libuniplugin",
-                "libvideobeauty.arcsoft",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libvideobeauty_interface.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblog",
-                "libm",
-                "libuniplugin",
-                "libvideobeauty.arcsoft",
-            ],
-        },
-
     },
     compile_multilib: "both",
     prefer: true,
@@ -2831,181 +2492,6 @@ cc_prebuilt_library_shared {
                 "libmpbase",
             ],
         },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "liblivefocus_capture_engine",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/liblivefocus_capture_engine.so",
-            ],
-            shared_libs: [
-                "libBeauty_v4.camera.samsung",
-                "libc",
-                "libc++",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/liblivefocus_capture_engine.so",
-            ],
-            shared_libs: [
-                "libBeauty_v4.camera.samsung",
-                "libc",
-                "libc++",
-                "libdl",
-                "libdualcam_refocus_image",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "liblivefocus_capture_interface",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/liblivefocus_capture_interface.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblivefocus_capture_engine",
-                "liblog",
-                "libm",
-                "libuniplugin",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/liblivefocus_capture_interface.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblivefocus_capture_engine",
-                "liblog",
-                "libm",
-                "libuniplugin",
-            ],
-        },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "liblivefocus_preview_engine",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/liblivefocus_preview_engine.so",
-            ],
-            shared_libs: [
-                "libBeauty_v4.camera.samsung",
-                "libc",
-                "libc++",
-                "libdl",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/liblivefocus_preview_engine.so",
-            ],
-            shared_libs: [
-                "libBeauty_v4.camera.samsung",
-                "libc",
-                "libc++",
-                "libdl",
-                "libdualcam_refocus_video",
-                "liblog",
-                "libm",
-                "libmpbase",
-            ],
-        },
-
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "liblivefocus_preview_interface",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/liblivefocus_preview_interface.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblivefocus_preview_engine",
-                "liblog",
-                "libm",
-                "libuniplugin",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/liblivefocus_preview_interface.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "liblivefocus_preview_engine",
-                "liblog",
-                "libm",
-                "libuniplugin",
-            ],
-        },
-
     },
     compile_multilib: "both",
     prefer: true,
