@@ -178,3 +178,26 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libOpenCL_so_1 \
     vendor_lib64_libOpenCL_so_1_1 \
     vendor_lib64_hw_vulkan_universal3830_so
+
+# Stock camera processing libraries (from A127FXXSDDXJ5)
+PRODUCT_PACKAGES += \
+    libremosaiclib_s5kgm2_cpu \
+    libexynoscamera_tdnr_plugin \
+    libLocalTM_capture_core.camera.samsung \
+    libLocalTM_wrapper.camera.samsung \
+    libBeauty_v4.camera.samsung \
+    libDualCamBokehCapture.camera.samsung \
+    libFace_Landmark_API.camera.samsung \
+    libHprFace_GAE_api.camera.samsung \
+    libHpr_RecGAE_cvFeature_v1.0.camera.samsung \
+    libOpenCv.camera.samsung \
+    libbeautyshot.arcsoft \
+    libface_landmark_lite.arcsoft \
+    libFaceService \
+    libvideobeauty.arcsoft \
+    libvideobeauty_interface \
+    libhigh_dynamic_range_bokeh \
+    liblivefocus_capture_engine \
+    liblivefocus_capture_interface \
+    liblivefocus_preview_engine \
+    liblivefocus_preview_interface
