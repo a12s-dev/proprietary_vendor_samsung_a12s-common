@@ -183,7 +183,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libmpbase \
     libremosaiclib_s5kgm2_cpu \
-    libexynoscamera_tdnr_plugin \
     libLocalTM_capture_core.camera.samsung \
     libLocalTM_wrapper.camera.samsung \
     libFace_Landmark_API.camera.samsung \

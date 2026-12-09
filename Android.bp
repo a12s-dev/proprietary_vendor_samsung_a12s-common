@@ -2183,53 +2183,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libexynoscamera_tdnr_plugin",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynoscamera_tdnr_plugin.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "libexynoscamera_plugin",
-                "libexynosutils",
-                "liblog",
-                "libm",
-                "libmfb",
-                "libutils",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynoscamera_tdnr_plugin.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libc++",
-                "libcutils",
-                "libdl",
-                "libexynoscamera_plugin",
-                "libexynosutils",
-                "liblog",
-                "libm",
-                "libmfb",
-                "libutils",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libLocalTM_capture_core.camera.samsung",
     owner: "samsung",
     strip: {
