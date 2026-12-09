@@ -201,3 +201,7 @@ PRODUCT_PACKAGES += \
     liblivefocus_capture_interface \
     liblivefocus_preview_engine \
     liblivefocus_preview_interface
+
+# Camera secondary deps
+PRODUCT_PACKAGES += \
+    libmpbase
