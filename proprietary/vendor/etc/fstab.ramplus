@@ -4,4 +4,4 @@
 # specify MF_CHECK, and must come before any filesystems that do specify MF_CHECK
 
 # SWAP
-/dev/block/zram0                                   none                swap      defaults                                              zramsize=3221225472,auto_configure
+/dev/block/zram0                                   none                swap      defaults                                              zramsize=1682554880,auto_configure
