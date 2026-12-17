@@ -1094,6 +1094,30 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libssl-tm",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libssl-tm.so",
+            ],
+            shared_libs: [
+                "libcrypto-tm",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libegis_fp_normal_sensor_test",
     owner: "samsung",
     strip: {
@@ -1911,8 +1935,8 @@ cc_prebuilt_binary {
                 "liblog",
                 "libm",
                 "libandroid_net",
-                "libssl",
-                "libcrypto",
+                "libssl-tm",
+                "libcrypto-tm",
                 "libz",
                 "libdl",
                 "libc",

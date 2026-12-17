@@ -146,6 +146,7 @@ PRODUCT_PACKAGES += \
     libbauthserver \
     libbauthtzcommon \
     libcrypto-tm \
+    libssl-tm \
     libegis_fp_normal_sensor_test \
     libengmode_client \
     libfloatingfeature \
